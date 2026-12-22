@@ -2,6 +2,8 @@ package com.wordhunt.englishmaster
 
 import com.wordhunt.englishmaster.platform.ads.InterstitialPolicy
 import com.wordhunt.englishmaster.platform.ads.RewardGate
+import com.wordhunt.englishmaster.platform.ads.adRequestConfiguration
+import com.google.android.libraries.ads.mobile.sdk.common.AgeRestrictedTreatment
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
@@ -12,6 +14,13 @@ class AdPolicyTest {
         for (id in listOf(BuildConfig.ADMOB_APP_ID, BuildConfig.ADMOB_BANNER_ID, BuildConfig.ADMOB_INTERSTITIAL_ID, BuildConfig.ADMOB_REWARDED_ID)) {
             if (BuildConfig.DEBUG) assertTrue(id.startsWith("ca-app-pub-3940256099942544"))
         }
+    }
+
+    // Runs against Google's real library, which is missing some methods that the compiler believes are there.
+    @Test fun `every age setting reaches the ads library`() {
+        assertEquals(AgeRestrictedTreatment.CHILD, adRequestConfiguration("CHILD").ageRestrictedTreatment)
+        assertEquals(AgeRestrictedTreatment.TEEN, adRequestConfiguration("TEEN").ageRestrictedTreatment)
+        assertEquals(AgeRestrictedTreatment.UNSPECIFIED, adRequestConfiguration("UNSPECIFIED").ageRestrictedTreatment)
     }
 
     @Test fun `interstitials wait for three levels and two and a half minutes`() {

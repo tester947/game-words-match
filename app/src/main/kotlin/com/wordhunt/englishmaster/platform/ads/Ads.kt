@@ -64,6 +64,18 @@ interface Ads {
     fun Banner(modifier: Modifier)
 }
 
+internal fun adRequestConfiguration(ageTreatment: String): RequestConfiguration = RequestConfiguration.Builder()
+    .setAgeRestrictedTreatment(
+        // Not valueOf: Google ships this enum without it, so calling it compiles but crashes the app.
+        when (ageTreatment) {
+            "TEEN" -> AgeRestrictedTreatment.TEEN
+            "UNSPECIFIED" -> AgeRestrictedTreatment.UNSPECIFIED
+            else -> AgeRestrictedTreatment.CHILD
+        },
+    )
+    .setMaxAdContentRating(RequestConfiguration.MaxAdContentRating.MAX_AD_CONTENT_RATING_G)
+    .build()
+
 /** AdMob through Google's GMA Next-Gen SDK. SDK callbacks arrive on background threads, so results are posted to the main thread. */
 class AdMobAds(private val policy: InterstitialPolicy = InterstitialPolicy()) : Ads {
     override val ready = MutableStateFlow(false)
@@ -110,12 +122,7 @@ class AdMobAds(private val policy: InterstitialPolicy = InterstitialPolicy()) : 
         initializing = true
         val context = activity.applicationContext
         val config = InitializationConfig.Builder(BuildConfig.ADMOB_APP_ID)
-            .setRequestConfiguration(
-                RequestConfiguration.Builder()
-                    .setAgeRestrictedTreatment(AgeRestrictedTreatment.valueOf(BuildConfig.ADMOB_AGE_TREATMENT))
-                    .setMaxAdContentRating(RequestConfiguration.MaxAdContentRating.MAX_AD_CONTENT_RATING_G)
-                    .build(),
-            )
+            .setRequestConfiguration(adRequestConfiguration(BuildConfig.ADMOB_AGE_TREATMENT))
             .build()
         // Google asks for this off the main thread; it can take long enough to freeze the screen.
         thread(name = "ads-init") {

@@ -39,8 +39,9 @@ class RealAppTest {
     @Test fun consentAndTestAdsAreConfigured() {
         waitFor("Daily challenge")
         assertTrue(BuildConfig.ADMOB_REWARDED_ID.startsWith("ca-app-pub-3940256099942544"))
-        // Whether an ad arrives depends on Google's servers, so it is reported rather than required.
         val container = (rule.activity.application as WordHuntApp).container
+        rule.waitUntil(60_000) { container.ads.ready.value }
+        // Whether an ad arrives depends on Google's servers, so it is reported rather than required.
         runCatching { rule.waitUntil(45_000) { container.ads.rewardedReady.value } }
         android.util.Log.i("RealAppTest", "AdMob ready=${container.ads.ready.value} rewarded test ad loaded=${container.ads.rewardedReady.value}")
     }
