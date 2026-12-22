@@ -1,0 +1,25 @@
+name: Validate levels
+
+on:
+  pull_request:
+  push:
+    branches: [main, develop]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Check all 450 levels
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-java@v6
+        with: { distribution: temurin, java-version: "21", cache: gradle }
+      - run: ./gradlew :tools:validateLevels
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: level-validation-report
+          path: build/reports/levels/validation-report.json

@@ -1,0 +1,112 @@
+Table|noun|A piece of furniture with a flat top and legs.|Put the plates on the table.
+Chair|noun|A seat with a back for one person.|He sat on a wooden chair.
+Kitchen|noun|The room where food is cooked.|Mum is in the kitchen.
+Bedroom|noun|The room where you sleep.|My bedroom has blue walls.
+Bathroom|noun|The room where you wash.|The bathroom is upstairs.
+Window|noun|A glass opening in a wall.|Open the window, please.
+Door|noun|The thing you open to enter a room.|Someone knocked on the door.
+Garden|noun|Land near a house where plants grow.|We grow beans in the garden.
+Roof|noun|The top cover of a building.|The roof keeps out the rain.
+Floor|noun|The part of a room you walk on.|The book fell on the floor.
+Stairs|noun|A set of steps inside a building.|She ran up the stairs.
+Mirror|noun|Glass in which you can see yourself.|He looked in the mirror.
+Pillow|noun|A soft thing for your head in bed.|This pillow is very soft.
+Blanket|noun|A thick, warm cover for a bed.|She put a blanket over the child.
+Lamp|noun|A thing that gives light in a room.|Turn on the lamp.
+Clock|noun|A thing on the wall that shows the time.|The clock says ten past four.
+Candle|noun|A stick of wax that burns to give light.|We lit a candle during dinner.
+Curtain|noun|Cloth that hangs over a window.|Close the curtain, it is dark.
+Carpet|noun|Thick soft material that covers a floor.|The cat slept on the carpet.
+Bucket|noun|An open container with a handle for carrying water.|Fill the bucket with water.
+Broom|noun|A brush with a long handle for sweeping.|He swept the yard with a broom.
+Soap|noun|Something you use with water to wash.|Wash your hands with soap.
+Towel|noun|A cloth for drying your body.|I need a dry towel.
+Key|noun|A small metal thing that opens a lock.|I cannot find my key.
+Family|noun|Parents, children and other relatives.|My family eats together on Sundays.
+Neighbour|noun|A person who lives near you.|Our neighbour feeds the cat.
+School|noun|A place where children learn.|We walk to school together.
+Teacher|noun|A person who helps students learn.|The teacher wrote on the board.
+Student|noun|A person who is learning at a school or college.|The student asked a question.
+Pencil|noun|A thin wooden thing for writing or drawing.|I drew the house with a pencil.
+Eraser|noun|A small thing that rubs out writing.|May I borrow your eraser?
+Ruler|noun|A straight tool for measuring and drawing lines.|Use a ruler to draw the line.
+Notebook|noun|A book of empty pages for writing in.|I wrote the words in my notebook.
+Lesson|noun|A time when you are taught something.|The music lesson starts at nine.
+Homework|noun|Work a student does after class.|I finished my homework before dinner.
+Library|noun|A place where you can borrow books.|The library closes at five.
+Exam|noun|An important test.|She passed the exam.
+Answer|noun|What you say or write when asked a question.|Write your answer here.
+Question|noun|Something you ask.|That is a good question.
+Friend|noun|A person you know well and like.|My best friend lives next door.
+Desk|noun|A table used for writing or working.|There is a computer on my desk.
+Paper|noun|Thin material for writing, drawing or printing on.|Draw a circle on the paper.
+Bread|noun|A baked food made from flour.|I had bread and cheese for lunch.
+Butter|noun|Soft yellow food made from cream.|Spread butter on the toast.
+Cheese|noun|A solid food made from milk.|This cheese is from France.
+Milk|noun|The white liquid that comes from cows.|She drinks milk every morning.
+Egg|noun|An oval food laid by a hen.|I ate a boiled egg.
+Rice|noun|Small white or brown grains eaten as food.|We had rice with fish.
+Soup|noun|A hot liquid food made with vegetables or meat.|This soup needs salt.
+Salad|noun|A cold dish of mixed vegetables.|He made a green salad.
+Apple|noun|A round fruit with red or green skin.|She put an apple in her bag.
+Banana|noun|A long, curved yellow fruit.|The banana is not ripe yet.
+Orange|noun|A round, juicy fruit with thick skin.|I peeled an orange.
+Lemon|noun|A sour yellow fruit.|Add some lemon to your tea.
+Grape|noun|A small round fruit that grows in bunches.|He dropped a grape on the floor.
+Tomato|noun|A soft red fruit used in salads.|Slice the tomato for the sandwich.
+Potato|noun|A round vegetable that grows underground.|Peel the potato and boil it.
+Carrot|noun|A long orange vegetable.|The rabbit loves a fresh carrot.
+Onion|noun|A round vegetable with a strong smell.|Cutting an onion makes me cry.
+Sugar|noun|Sweet white or brown grains.|Do you take sugar in your coffee?
+Honey|noun|Sweet, sticky food made by bees.|I like honey on my toast.
+Water|noun|The clear liquid that falls as rain.|Drink a glass of water.
+Juice|noun|The liquid from fruit.|He ordered a glass of apple juice.
+Breakfast|noun|The first meal of the day.|I had eggs for breakfast.
+Lunch|noun|The meal in the middle of the day.|We eat lunch at one.
+Dinner|noun|The main meal, usually in the evening.|What is for dinner tonight?
+Spoon|noun|A tool with a small bowl, used for eating soup.|Stir the tea with a spoon.
+Fork|noun|A tool with points, used for eating.|Put the fork on the left.
+Knife|noun|A tool with a blade for cutting.|The knife is in the drawer.
+Plate|noun|A flat round dish.|He put some rice on his plate.
+Cup|noun|A small bowl with a handle for drinks.|I would like a cup of tea.
+Bottle|noun|A tall container for liquids with a narrow neck.|She bought a bottle of water.
+Train|noun|A long vehicle that runs on rails.|The train leaves at noon.
+Plane|noun|A vehicle with wings that flies.|The plane landed safely.
+Bicycle|noun|A vehicle with two wheels and pedals.|I ride my bicycle to work.
+Boat|noun|A small vehicle that travels on water.|We crossed the river by boat.
+Ticket|noun|A piece of paper that lets you travel or enter.|Show your ticket at the gate.
+Passport|noun|A small official book you need to enter another country.|My passport is in my bag.
+Luggage|noun|The bags you take when you travel.|Our luggage did not arrive.
+Suitcase|noun|A large case for clothes when you travel.|She packed her suitcase last night.
+Airport|noun|A place where planes arrive and leave.|The airport is far from the city.
+Hotel|noun|A building where travellers pay to stay.|The hotel has a swimming pool.
+Station|noun|A place where trains or buses stop.|Meet me at the station.
+Street|noun|A road with buildings along it.|Look both ways before you cross the street.
+Bridge|noun|Something built over a river or road so people can cross.|We walked over the bridge.
+Map|noun|A drawing that shows where places are.|The map shows all the streets.
+Holiday|noun|A time when you do not work or go to school.|We went to Spain on holiday.
+Market|noun|A place where people buy and sell things.|She buys fruit at the market.
+Shop|noun|A place where you buy things.|The shop sells old books.
+Money|noun|Coins and notes used to pay for things.|He saves money every month.
+Cook|verb|To make food ready to eat.|I cook dinner on Fridays.
+Wash|verb|To clean with water.|Please wash the dishes.
+Sleep|verb|To rest with your eyes closed.|Babies sleep a lot.
+Wake|verb|To stop being asleep.|I wake at seven every day.
+Dress|verb|To put clothes on.|The little boy can dress himself.
+Walk|verb|To move on foot.|We walk in the park after dinner.
+Drive|verb|To control a car.|My sister can drive a van.
+Read|verb|To look at words and understand them.|I read before bed.
+Write|verb|To put words on paper.|Please write your name.
+Listen|verb|To pay attention to a sound.|Please listen to the teacher.
+Speak|verb|To say words.|Can you speak Spanish?
+Drink|verb|To take liquid into your mouth.|I drink tea in the morning.
+Carry|verb|To hold something and take it somewhere.|Can you carry this bag?
+Clothes|noun|Things you wear.|I folded the clean clothes.
+Jacket|noun|A short coat.|Take a jacket, it may rain.
+Shirt|noun|Clothing for the top half of the body, with buttons.|He ironed his white shirt.
+Umbrella|noun|A thing you hold over your head in the rain.|I left my umbrella on the bus.
+Weather|noun|How hot, cold, wet or dry it is outside.|The weather is lovely today.
+Morning|noun|The early part of the day.|I go running in the morning.
+Evening|noun|The part of the day between afternoon and night.|We watch films in the evening.
+Weekend|noun|Saturday and Sunday.|What are you doing this weekend?
+Birthday|noun|The day each year when you become a year older.|Her birthday is in June.

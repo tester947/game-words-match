@@ -1,0 +1,112 @@
+Happy|adjective|Feeling good or showing pleasure.|I feel happy today.
+Brave|adjective|Ready to face danger or difficulty; not afraid.|The brave girl helped her friend.
+Tiny|adjective|Very small.|A tiny bird sat on the branch.
+Quick|adjective|Moving or doing something fast.|He is a quick learner.
+Clever|adjective|Good at learning, understanding or solving problems.|That was a clever idea.
+Sad|adjective|Not happy; feeling like you want to cry.|She was sad when her cat got lost.
+Big|adjective|Large in size.|They live in a big house.
+Hot|adjective|Having a high temperature.|Be careful, the soup is hot.
+Cold|adjective|Having a low temperature.|The water in the lake is cold.
+Fast|adjective|Moving with great speed.|A fast car passed us.
+Slow|adjective|Taking a long time to move or happen.|The old bus is very slow.
+Good|adjective|Pleasant or of high quality.|This is a good book.
+Bad|adjective|Not nice or of low quality.|The milk has a bad smell.
+New|adjective|Made or bought a short time ago.|I like your new shoes.
+Old|adjective|Having lived or existed for many years.|My grandfather is old but strong.
+Tall|adjective|Higher than most people or things.|My brother is tall for his age.
+Short|adjective|Not long, or not high.|Her hair is short.
+Long|adjective|Measuring a great distance from end to end.|We walked down a long road.
+Kind|adjective|Friendly and caring to other people.|The nurse was kind to me.
+Mean|adjective|Not friendly; unkind to others.|It is mean to laugh at people.
+Nice|adjective|Pleasant, or friendly.|We had a nice day at the beach.
+Calm|adjective|Peaceful; not worried or excited.|Stay calm and take a deep breath.
+Angry|adjective|Feeling strong and unfriendly because something is wrong.|Dad was angry about the broken window.
+Tired|adjective|Needing rest or sleep.|I am tired after the long walk.
+Funny|adjective|Making you laugh.|He told us a funny story.
+Silly|adjective|Not serious or sensible, often in a playful way.|She made a silly face at the baby.
+Proud|adjective|Pleased about something you or someone close has done.|Mum is proud of my drawing.
+Shy|adjective|Nervous about meeting or talking to people.|The shy boy hid behind his mother.
+Bored|adjective|Having nothing interesting to do.|I was bored during the long trip.
+Glad|adjective|Pleased about something.|I am glad you came.
+Lucky|adjective|Having good things happen by chance.|You are lucky to have a garden.
+Hungry|adjective|Wanting to eat.|The hungry dog looked at my lunch.
+Thirsty|adjective|Needing something to drink.|Running makes me thirsty.
+Sleepy|adjective|Ready to go to bed.|The warm room made me sleepy.
+Lonely|adjective|Unhappy because you are not with other people.|He felt lonely in the new city.
+Scared|adjective|Feeling fear.|The cat is scared of loud noises.
+Upset|adjective|Unhappy or worried because something bad happened.|She was upset about the lost ring.
+Loved|adjective|Cared about very much by someone.|Every child should feel loved.
+Safe|adjective|Not in danger.|Keep your money in a safe place.
+Soft|adjective|Smooth and easy to press; not hard.|The baby has a soft blanket.
+Hard|adjective|Firm and not easy to break or bend.|The ground is hard and dry.
+Easy|adjective|Not difficult to do.|The first question was easy.
+Loud|adjective|Making a lot of sound.|The music is too loud.
+Quiet|adjective|Making very little sound.|Please be quiet in the library.
+Clean|adjective|Not dirty.|Put on a clean shirt.
+Dirty|adjective|Covered with mud, dust or marks.|His boots were dirty after the game.
+Dry|adjective|Having no water in it or on it.|Hang the towel in a dry place.
+Wet|adjective|Covered with water.|My hair is wet from the rain.
+Full|adjective|Holding as much as possible.|The glass is full of juice.
+Empty|adjective|Having nothing inside.|The box was empty.
+Light|adjective|Not heavy.|This bag is light enough to carry.
+Heavy|adjective|Weighing a lot.|The stone was too heavy to lift.
+Dark|adjective|Having little or no sunshine or lamplight.|It gets dark early in winter.
+Bright|adjective|Shining strongly, or full of colour.|She wore a bright yellow coat.
+Warm|adjective|A little hot, in a pleasant way.|The kitchen is warm and cosy.
+Cool|adjective|A little cold, in a pleasant way.|A cool wind came from the sea.
+Young|adjective|In the early part of life.|The young tree needs water.
+Pretty|adjective|Nice to look at.|What a pretty flower!
+Ugly|adjective|Not nice to look at.|The ugly duckling became a swan.
+Rich|adjective|Having a lot of money.|The rich man built a school.
+Poor|adjective|Having very little money.|The charity helps poor families.
+Weak|adjective|Not having much strength.|He felt weak after his illness.
+Strong|adjective|Having a lot of power in the body.|A strong horse pulled the cart.
+Sweet|adjective|Tasting like sugar or honey.|This apple is sweet.
+Sour|adjective|Having a sharp taste like a lemon.|The green grapes are sour.
+Fresh|adjective|Just made or picked; not old.|We ate fresh bread for breakfast.
+Thin|adjective|Not wide or thick.|Cut the cheese into thin slices.
+Thick|adjective|Wide from one side to the other; not slim.|He wore a thick wool jumper.
+Wide|adjective|Large from side to side.|The river is wide here.
+Narrow|adjective|Small from side to side.|We drove along a narrow street.
+Deep|adjective|Going down a long way.|The pool is deep at this end.
+Flat|adjective|Level, with no high or low parts.|The land here is flat.
+Round|adjective|Shaped like a ball or a circle.|We sat at a round table.
+Sharp|adjective|Having an edge or point that can cut.|Take care with that sharp knife.
+Smooth|adjective|Having an even surface with no bumps.|The baby has smooth skin.
+Rough|adjective|Not even; having bumps on the surface.|The bark of the tree is rough.
+Huge|adjective|Extremely big.|A huge ship came into the port.
+Great|adjective|Very good, or very large.|We had a great time at the party.
+Small|adjective|Little in size.|A small mouse ran under the door.
+Late|adjective|After the usual or planned time.|The train was late again.
+Early|adjective|Before the usual or planned time.|We had an early breakfast.
+Busy|adjective|Having a lot to do.|Mum is busy in the office.
+Free|adjective|Costing nothing, or able to do as you like.|The museum is free on Sundays.
+Ready|adjective|Prepared to do something.|Dinner is ready.
+Right|adjective|Correct.|That is the right answer.
+Wrong|adjective|Not correct.|I took the wrong bus.
+True|adjective|Real or correct, not made up.|This is a true story.
+False|adjective|Not real or correct.|Is the sentence true or false?
+Neat|adjective|Tidy and in good order.|Her desk is always neat.
+Messy|adjective|Untidy, with things all over.|My room is messy today.
+Polite|adjective|Having good manners.|It is polite to say thank you.
+Rude|adjective|Having bad manners.|It is rude to shout at a waiter.
+Honest|adjective|Telling the truth.|An honest boy gave back the wallet.
+Lazy|adjective|Not wanting to work or move.|The lazy cat slept all day.
+Smart|adjective|Able to learn and think well.|She is a smart student.
+Wise|adjective|Able to make good choices because of experience.|Grandma gave me wise advice.
+Eager|adjective|Wanting very much to do something.|The class was eager to begin.
+Fair|adjective|Treating everyone in the same way.|The teacher is fair to all of us.
+Alone|adjective|Without any other people.|He likes to be alone when he reads.
+Ill|adjective|Not well; sick.|She stayed at home because she was ill.
+Well|adjective|In good health.|I hope you are well.
+Fit|adjective|Healthy and strong because of exercise.|Swimming keeps you fit.
+Odd|adjective|Strange or unusual.|I heard an odd noise outside.
+Mad|adjective|Very annoyed with someone.|Are you mad at me?
+Dull|adjective|Not bright or not interesting.|It was a dull, grey morning.
+Real|adjective|Actually existing; not imagined.|Is that a real diamond?
+Open|adjective|Not closed.|The shop is open until six.
+Low|adjective|Near the ground; not high.|The dog jumped over the low wall.
+High|adjective|A long way above the ground.|The kite flew high in the sky.
+Near|adjective|A short distance away.|The school is near my home.
+Far|adjective|A long distance away.|Is the station far from here?
+Merry|adjective|Cheerful and full of fun.|They sang a merry song.

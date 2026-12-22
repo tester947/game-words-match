@@ -1,0 +1,112 @@
+Cat|noun|A small furry pet that says "meow".|The cat is asleep on the chair.
+Dog|noun|A pet that barks and can guard a house.|Our dog loves long walks.
+Lion|noun|A large wild animal of the same family as house pets that purr, known for its roar.|The lion rested under a tree.
+Tiger|noun|A large wild animal with orange fur and black stripes.|A tiger can swim very well.
+Bear|noun|A large, heavy wild animal with thick fur.|The bear caught a fish in the river.
+Wolf|noun|A wild animal like a large dog that lives in a pack.|We heard a wolf howl at night.
+Fox|noun|A wild animal with red-brown fur and a thick tail.|A fox ran across the field.
+Rabbit|noun|A small animal with long ears that hops.|The rabbit ate a carrot.
+Horse|noun|A large animal that people ride.|She rides her horse every morning.
+Sheep|noun|A farm animal that gives us wool.|The sheep are in the green field.
+Goat|noun|A farm animal with horns and a short beard.|The goat climbed onto the rocks.
+Cow|noun|A large farm animal that gives milk.|The farmer milks the cow twice a day.
+Pig|noun|A pink or black farm animal with a flat nose.|The pig rolled in the mud.
+Duck|noun|A water bird with wide feet and a flat beak.|A duck swam across the pond.
+Goose|noun|A large water bird with a long neck.|The goose chased us from the gate.
+Chicken|noun|A farm bird kept for its eggs and meat.|The chicken laid a brown egg.
+Eagle|noun|A large bird that hunts and has excellent eyesight.|An eagle flew over the mountain.
+Owl|noun|A bird with big eyes that hunts at night.|The owl sat in the old barn.
+Parrot|noun|A colourful bird that can copy speech.|My parrot can say hello.
+Swan|noun|A large white water bird with a long curved neck.|A white swan crossed the lake.
+Robin|noun|A small bird with a red chest.|A robin sang in the garden.
+Penguin|noun|A black and white sea bird that cannot fly.|The penguin slid across the ice.
+Snake|noun|A long, thin animal with no legs.|The snake hid in the grass.
+Lizard|noun|A small reptile with four legs and a long tail.|A lizard sat on the warm wall.
+Turtle|noun|A slow animal with a hard shell on its back.|The turtle swam to the beach.
+Frog|noun|A small green animal that jumps and lives near water.|The frog jumped into the pond.
+Whale|noun|The largest animal in the sea.|We saw a whale from the boat.
+Dolphin|noun|A friendly, clever sea animal that breathes air.|A dolphin jumped out of the water.
+Shark|noun|A large sea fish with many sharp teeth.|The shark swam below the boat.
+Crab|noun|A sea animal with a hard shell and two claws.|The crab walked sideways on the sand.
+Octopus|noun|A sea animal with eight arms.|The octopus changed colour.
+Salmon|noun|A large silver fish with pink flesh.|The salmon swims up the river.
+Monkey|noun|A clever animal with a long tail that climbs trees.|The monkey took a banana.
+Elephant|noun|The largest land animal, with a long trunk.|The elephant sprayed water on its back.
+Giraffe|noun|A very tall African animal with a long neck.|The giraffe ate leaves from the top of the tree.
+Zebra|noun|An African animal like a horse with black and white stripes.|The zebra drank from the river.
+Camel|noun|A desert animal with one or two humps.|A camel can live for days without water.
+Kangaroo|noun|An Australian animal that jumps and carries its baby in a pouch.|The kangaroo hopped over the fence.
+Panda|noun|A black and white animal from China that eats bamboo.|The panda ate bamboo all morning.
+Deer|noun|A shy forest animal; the male often has antlers.|A deer ran between the trees.
+Mouse|noun|A tiny animal with a long thin tail.|A mouse ate the cheese.
+Squirrel|noun|A small animal with a bushy tail that collects nuts.|The squirrel hid a nut in the ground.
+Hedgehog|noun|A small animal covered in sharp spines.|The hedgehog rolled into a ball.
+Bat|noun|A small animal that flies at night.|A bat flew out of the cave.
+Bee|noun|An insect that makes honey.|A bee landed on the flower.
+Ant|noun|A tiny insect that lives in large groups.|An ant carried a crumb of bread.
+Spider|noun|A small creature with eight legs that spins webs.|The spider made a web in the corner.
+Butterfly|noun|An insect with large, colourful wings.|A blue butterfly sat on my hand.
+Beetle|noun|An insect with a hard, shiny back.|A black beetle crawled under the leaf.
+Snail|noun|A small, slow creature with a shell on its back.|The snail left a silver trail.
+Worm|noun|A long, thin creature that lives in soil.|The bird pulled a worm from the ground.
+Puppy|noun|A baby dog.|The puppy chewed my shoe.
+Kitten|noun|A baby cat.|The kitten played with a ball of wool.
+Lamb|noun|A baby sheep.|The lamb stayed close to its mother.
+Calf|noun|A baby cow.|The calf was born this morning.
+Tree|noun|A tall plant with a wooden trunk and branches.|We sat under the tree.
+Flower|noun|The colourful part of a plant.|He gave her a red flower.
+Grass|noun|The thin green plants that cover fields and lawns.|The grass is wet this morning.
+Leaf|noun|A flat green part that grows on a branch.|A yellow leaf fell to the ground.
+Root|noun|The part of a plant that grows under the ground.|The root takes water from the soil.
+Branch|noun|A part of a tree that grows out from the trunk.|The bird built a nest on a branch.
+Seed|noun|The small part of a plant from which a new one grows.|Plant the seed in warm soil.
+Rose|noun|A sweet-smelling flower with thorns.|She picked a pink rose.
+Tulip|noun|A cup-shaped spring flower.|A red tulip grew by the door.
+Bamboo|noun|A tall, hard, hollow grass that grows fast.|The chair is made of bamboo.
+Cactus|noun|A desert plant with sharp spines.|A cactus needs very little water.
+Moss|noun|A soft green plant that grows on wet stones.|Green moss covered the old wall.
+Forest|noun|A large area full of trees.|They got lost in the forest.
+Jungle|noun|A thick, hot, wet place full of trees and plants.|Many insects live in the jungle.
+Desert|noun|A dry place with very little rain.|It is hot in the desert by day.
+Island|noun|Land with water all around it.|We took a boat to the island.
+Beach|noun|A sandy or stony place beside the sea.|The children played on the beach.
+Ocean|noun|A very large area of salt water.|Ships cross the ocean every day.
+River|noun|A long line of fresh water that flows to the sea.|The river runs through the town.
+Lake|noun|A large area of water with land around it.|We went fishing on the lake.
+Pond|noun|A small area of still water.|Two ducks live on the pond.
+Stream|noun|A small, narrow river.|We jumped across the stream.
+Waterfall|noun|A place where a river drops over a cliff.|The waterfall was loud and beautiful.
+Mountain|noun|A very high piece of land.|There is snow on the mountain.
+Hill|noun|A raised area of land, lower than a mountain.|We ran down the hill.
+Valley|noun|Low land between hills.|A small village lies in the valley.
+Cave|noun|A large hole in rock or under the ground.|The cave was dark and cold.
+Cliff|noun|A high, steep wall of rock.|Do not go near the edge of the cliff.
+Volcano|noun|A mountain that can throw out hot rock and ash.|The volcano is quiet now.
+Field|noun|An open area of land for crops or animals.|Cows stood in the field.
+Meadow|noun|Grassy land with wild flowers.|We had a picnic in the meadow.
+Farm|noun|Land where crops are grown and animals are kept.|My uncle works on a farm.
+Rock|noun|A large piece of stone.|She sat on a rock by the sea.
+Sand|noun|Tiny grains found on beaches and in deserts.|I have sand in my shoes.
+Soil|noun|The earth in which plants grow.|The soil here is good for tomatoes.
+Mud|noun|Soft, wet earth.|My boots are covered in mud.
+Rain|noun|Water that falls from the clouds.|The rain stopped at noon.
+Snow|noun|Soft white flakes of ice that fall from the sky.|The snow covered the road.
+Storm|noun|Bad weather with strong wind and rain.|The storm broke a window.
+Thunder|noun|The loud noise in the sky after lightning.|The thunder frightened the dog.
+Lightning|noun|A bright flash of electricity in the sky.|Lightning lit up the sky.
+Cloud|noun|A white or grey shape in the sky made of tiny drops of water.|A dark cloud hid the sun.
+Rainbow|noun|An arch of colours seen in the sky.|We saw a rainbow after the storm.
+Wind|noun|Moving air.|The wind blew my hat away.
+Sun|noun|The star that gives us light and heat.|The sun rises in the east.
+Moon|noun|The round object that goes around the Earth.|The moon is bright tonight.
+Star|noun|A tiny bright light in the night sky.|I can see one star above the house.
+Sky|noun|The space above us where clouds are.|The sky is clear and blue.
+Nest|noun|A home that a bird builds.|There are three eggs in the nest.
+Feather|noun|One of the light, soft parts that cover a bird.|I found a white feather on the path.
+Wing|noun|The part of a bird or insect used for flying.|The bird hurt its wing.
+Tail|noun|The long part at the back end of an animal.|The dog wagged its tail.
+Paw|noun|The foot of an animal such as a cat.|The puppy lifted its paw.
+Claw|noun|A sharp, curved nail on an animal's foot.|The kitten caught its claw in my jumper.
+Fur|noun|The thick, soft hair on an animal.|The rabbit has white fur.
+Shell|noun|The hard outer cover of an egg, nut or sea creature.|She found a pretty shell on the beach.
+Habitat|noun|The natural home of an animal or plant.|The forest is the habitat of many birds.

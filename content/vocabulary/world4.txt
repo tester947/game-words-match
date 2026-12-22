@@ -1,0 +1,118 @@
+Enormous|adjective|Extremely large; a stronger word than "big".|An enormous wave hit the ship.
+Gigantic|adjective|Extremely large, like a giant.|A gigantic statue stood in the square.
+Massive|adjective|Very large and heavy.|A massive rock blocked the road.
+Vast|adjective|Extremely wide or great in area.|The vast desert seemed to have no end.
+Minute|adjective|Extremely small.|There was a minute crack in the glass.
+Little|adjective|Not big; small and often sweet.|They live in a little cottage.
+Joyful|adjective|Full of great happiness.|It was a joyful wedding.
+Cheerful|adjective|Happy and showing it.|Her cheerful voice woke everyone.
+Delighted|adjective|Very pleased.|I was delighted with the present.
+Content|adjective|Satisfied with what you have.|He was content to sit and read.
+Gloomy|adjective|Dark or sad, without hope.|The empty house looked gloomy.
+Miserable|adjective|Very unhappy or uncomfortable.|We were cold and miserable in the rain.
+Furious|adjective|Extremely angry.|She was furious when she saw the mess.
+Annoyed|adjective|A little angry.|He was annoyed by the noise.
+Terrified|adjective|Extremely frightened.|The boy was terrified of the dark.
+Afraid|adjective|Feeling fear.|Do not be afraid of the dog.
+Fearless|adjective|Not frightened of anything.|The fearless climber reached the top.
+Bold|adjective|Brave and confident.|It was a bold plan.
+Timid|adjective|Shy and easily frightened.|The timid deer ran away.
+Rapid|adjective|Happening very quickly.|The town has seen rapid growth.
+Swift|adjective|Quick and smooth in movement.|A swift runner won the race.
+Sluggish|adjective|Moving or working more slowly than usual.|I feel sluggish after a big lunch.
+Gentle|adjective|Kind, soft and careful.|Be gentle with the kitten.
+Harsh|adjective|Unkind, severe or unpleasant.|The winter here is harsh.
+Cruel|adjective|Causing pain to others on purpose.|It is cruel to tease animals.
+Generous|adjective|Happy to give and share.|Thank you for your generous gift.
+Greedy|adjective|Wanting more than you need.|The greedy king wanted all the gold.
+Selfish|adjective|Caring only about yourself.|It is selfish to keep all the sweets.
+Friendly|adjective|Kind and pleasant to others.|Our new classmate is friendly.
+Hostile|adjective|Very unfriendly, ready to fight.|The crowd became hostile.
+Pleasant|adjective|Nice and enjoyable.|We had a pleasant evening.
+Awful|adjective|Very bad.|The food at that cafe was awful.
+Terrible|adjective|Extremely bad.|There was a terrible storm last night.
+Wonderful|adjective|Extremely good.|What a wonderful surprise!
+Excellent|adjective|Very high in quality.|Your work is excellent.
+Superb|adjective|Of the very best quality.|The view from the hotel is superb.
+Beautiful|adjective|Very pleasing to look at or hear.|She sang a beautiful song.
+Gorgeous|adjective|Extremely attractive.|They wore gorgeous costumes.
+Hideous|adjective|Extremely ugly.|He bought a hideous green lamp.
+Elegant|adjective|Graceful and stylish.|She wore an elegant black dress.
+Clumsy|adjective|Often dropping things or falling.|I am so clumsy, I broke a cup.
+Graceful|adjective|Moving in a smooth, attractive way.|The dancer was graceful.
+Ancient|adjective|Thousands of years old.|We visited an ancient temple.
+Modern|adjective|New and up to date.|They live in a modern flat.
+Recent|adjective|Happening a short time ago.|This is a recent photo of my son.
+Antique|adjective|Old and often valuable.|He collects antique clocks.
+Wealthy|adjective|Having a lot of money.|A wealthy family owns the castle.
+Broke|adjective|Having no money at all; informal.|I am broke until Friday.
+Costly|adjective|Having a high price.|It was a costly mistake.
+Cheap|adjective|Low in price.|I found a cheap flight.
+Expensive|adjective|Having a high price.|That watch is too expensive.
+Simple|adjective|Easy to understand or do.|The rules of the game are simple.
+Complex|adjective|Having many parts; hard to understand.|The human brain is complex.
+Difficult|adjective|Not easy.|The last question was difficult.
+Tricky|adjective|Needing skill or care because of small problems.|This is a tricky puzzle.
+Solid|adjective|Firm and strong; not liquid or hollow.|The door is made of solid oak.
+Liquid|adjective|Flowing freely like water.|Use liquid soap to wash the car.
+Fragile|adjective|Easily broken.|The old vase is fragile.
+Sturdy|adjective|Strong and not easily broken.|You need sturdy boots for the climb.
+Flexible|adjective|Able to bend or change easily.|A gymnast must be flexible.
+Rigid|adjective|Stiff and unable to bend.|The box is made of rigid plastic.
+Shallow|adjective|Not deep.|Children can play in the shallow water.
+Steep|adjective|Rising or falling sharply.|The path up the hill is steep.
+Straight|adjective|Without a bend or curve.|Draw a straight line.
+Curved|adjective|Bending smoothly, not in a line.|The road is curved here.
+Hollow|adjective|Having an empty space inside.|An owl lives in the hollow tree.
+Vacant|adjective|Empty and not being used.|Is this seat vacant?
+Crowded|adjective|Full of people.|The bus was crowded this morning.
+Noisy|adjective|Making a lot of sound.|We live on a noisy street.
+Silent|adjective|Making no sound at all.|The forest was silent.
+Peaceful|adjective|Calm and without trouble.|It is peaceful by the lake.
+Anxious|adjective|Worried about what may happen.|She was anxious about her exam.
+Nervous|adjective|Worried and not relaxed.|I am always nervous before a show.
+Relaxed|adjective|Calm, with no worries.|He felt relaxed after his holiday.
+Confident|adjective|Sure that you can do something well.|She gave a confident speech.
+Humble|adjective|Not thinking you are better than others.|The champion was humble.
+Arrogant|adjective|Thinking you are better than others.|The arrogant man would not say sorry.
+Loyal|adjective|Always supporting your friends.|A dog is a loyal companion.
+Reliable|adjective|Able to be trusted.|We need a reliable car.
+Curious|adjective|Wanting to know or learn more.|The curious cat looked in the box.
+Patient|adjective|Able to wait calmly.|Please be patient, the bus will come.
+Stubborn|adjective|Refusing to change your mind.|He is too stubborn to ask for help.
+Sensible|adjective|Showing good judgement.|Wear sensible shoes for the walk.
+Foolish|adjective|Not wise; silly.|It was foolish to swim in the storm.
+Careful|adjective|Trying to avoid mistakes or danger.|Be careful on the icy path.
+Careless|adjective|Not paying enough attention.|A careless driver hit the gate.
+Useful|adjective|Helpful for doing something.|This is a useful tool.
+Useless|adjective|Not helpful at all.|A broken umbrella is useless.
+Famous|adjective|Known by many people.|He met a famous singer.
+Unknown|adjective|Not familiar to people.|The painter was unknown in his lifetime.
+Common|adjective|Happening often or found in many places.|Smith is a common name.
+Rare|adjective|Not seen or found very often.|This is a rare flower.
+Ordinary|adjective|Normal, not special.|It was just an ordinary day.
+Unusual|adjective|Different from what is normal.|She has an unusual name.
+Dangerous|adjective|Likely to cause harm.|It is dangerous to play near the road.
+Harmless|adjective|Not able to hurt you.|This spider is harmless.
+Freezing|adjective|Extremely cold.|It is freezing outside.
+Boiling|adjective|Extremely hot.|It was boiling in the car.
+Damp|adjective|A little wet.|The clothes are still damp.
+Soaked|adjective|Completely wet.|We got soaked in the storm.
+Spotless|adjective|Perfectly clean.|The kitchen was spotless.
+Filthy|adjective|Extremely dirty.|His football kit was filthy.
+Exhausted|adjective|Extremely tired.|She was exhausted after the race.
+Energetic|adjective|Full of life and activity.|The puppy is very energetic.
+Starving|adjective|Extremely hungry.|I am starving, when is dinner?
+Delicious|adjective|Tasting very good.|The cake was delicious.
+Bitter|adjective|Having a strong, sharp taste that is not sweet.|Dark chocolate can taste bitter.
+Spicy|adjective|Having a strong, hot flavour.|This curry is spicy.
+Fascinating|adjective|Extremely interesting.|The museum was fascinating.
+Boring|adjective|Not interesting.|The film was long and boring.
+Hilarious|adjective|Extremely funny.|His joke was hilarious.
+Serious|adjective|Not joking; important.|This is a serious problem.
+Major|adjective|Very large or important.|Traffic is a major problem here.
+Minor|adjective|Small and not very important.|It was only a minor cut.
+Public|adjective|Open to everyone.|This is a public park.
+Private|adjective|Only for one person or group.|This is a private garden.
+Guilty|adjective|Having done something wrong.|He felt guilty about the lie.
+Innocent|adjective|Not having done anything wrong.|The judge said she was innocent.
