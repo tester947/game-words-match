@@ -1,0 +1,114 @@
+Office|noun|A place where people work at desks.|Her office is on the third floor.
+Career|noun|The jobs you do during your working life.|He began his career as a cook.
+Salary|noun|Money you are paid each month for your job.|The salary is paid on Friday.
+Manager|noun|A person in charge of a team or business.|The manager solved the problem.
+Colleague|noun|A person you work with.|My colleague helped me with the report.
+Customer|noun|A person who buys something.|The customer asked for a receipt.
+Client|noun|A person who pays for a professional service.|The lawyer met her client.
+Employer|noun|A person or company that gives people jobs.|My employer pays for my training.
+Interview|noun|A meeting where someone asks you questions, often for a job.|I have a job interview tomorrow.
+Contract|noun|A written legal agreement.|Read the contract before you sign it.
+Deadline|noun|The latest time by which something must be done.|The deadline is Monday at noon.
+Meeting|noun|A time when people come together to talk.|The meeting lasted an hour.
+Project|noun|A planned piece of work.|Our project is about clean energy.
+Report|noun|A written or spoken account of something.|She wrote a report on the accident.
+Schedule|noun|A plan of times and activities.|My schedule is full this week.
+Budget|noun|A plan for how to spend money.|We have a small budget for the party.
+Profit|noun|Money a business makes after paying its costs.|The shop made a profit last year.
+Company|noun|A business that makes or sells things.|The company has fifty workers.
+Factory|noun|A building where things are made by machines.|The factory makes bicycles.
+Industry|noun|The making of goods, or a type of business.|The film industry is growing.
+Engineer|noun|A person who designs machines, roads or buildings.|The engineer designed a new bridge.
+Architect|noun|A person who designs buildings.|The architect drew plans for our house.
+Scientist|noun|A person who studies the natural world.|The scientist looked through her microscope.
+Surgeon|noun|A doctor who does operations.|The surgeon saved his life.
+Lawyer|noun|A person whose job is to give advice about the law.|You should speak to a lawyer.
+Journalist|noun|A person who writes news stories.|The journalist asked the mayor a question.
+Accountant|noun|A person who checks and records money for a business.|Our accountant checks the bills.
+Electrician|noun|A person who repairs wires and lights.|The electrician fixed the lights.
+Mechanic|noun|A person who repairs cars and machines.|The mechanic changed the oil.
+Assistant|noun|A person who helps someone in their job.|The shop assistant was helpful.
+Volunteer|noun|A person who works without being paid.|She is a volunteer at the hospital.
+Education|noun|The process of teaching and learning.|Education can change lives.
+University|noun|A place where students study for a degree.|He studies law at university.
+Degree|noun|What you receive after finishing a university course.|She has a degree in history.
+Research|noun|Careful study to find new facts.|Their research may help sick children.
+Knowledge|noun|What you know and understand.|He has a good knowledge of plants.
+Skill|noun|The ability to do something well.|Reading is an important skill.
+Subject|noun|An area of study, such as maths.|Science is my favourite subject.
+Chapter|noun|One of the main parts of a book.|Read the first chapter for homework.
+Essay|noun|A short piece of writing on one topic.|I wrote an essay about the sea.
+Grammar|noun|The rules of a language.|English grammar can be hard.
+Vocabulary|noun|All the words a person knows.|Reading builds your vocabulary.
+Paragraph|noun|A group of sentences about one idea.|Start a new paragraph here.
+Sentence|noun|A group of words with a complete meaning.|Write a sentence with this word.
+Dictionary|noun|A book that explains what words mean.|Look it up in a dictionary.
+Mathematics|noun|The study of numbers and shapes.|Mathematics is used in building.
+Geography|noun|The study of the Earth, its places and people.|In geography we learned about rivers.
+History|noun|The study of the past.|I enjoy history lessons.
+Chemistry|noun|The science of what things are made of.|We mixed two liquids in chemistry.
+Physics|noun|The science of energy, heat, light and movement.|Physics explains why things fall.
+Biology|noun|The science of living things.|We study cells in biology.
+Astronomy|noun|The scientific study of stars and planets.|Astronomy is my hobby.
+Experiment|noun|A scientific test.|The experiment did not work.
+Laboratory|noun|A room for scientific work.|Wear glasses in the laboratory.
+Microscope|noun|A tool that makes tiny things look bigger.|Look at the leaf under the microscope.
+Telescope|noun|A tool for seeing things that are far away.|We saw Mars through the telescope.
+Theory|noun|An idea that tries to explain something.|He has a theory about the stars.
+Evidence|noun|Facts that show something is true.|There is no evidence of life there.
+Result|noun|What happens because of something.|The result surprised everyone.
+Method|noun|A way of doing something.|This is a simple method of cooking rice.
+Formula|noun|A rule written with letters and numbers.|Learn the formula for speed.
+Element|noun|A simple substance such as gold or oxygen.|Gold is a chemical element.
+Oxygen|noun|A gas in the air that we need to live.|Plants give out oxygen.
+Hydrogen|noun|The lightest gas.|Water is made of hydrogen and oxygen.
+Carbon|noun|A substance found in coal, diamonds and all living things.|Coal is mostly carbon.
+Atom|noun|The smallest part of a chemical substance.|An atom is too small to see.
+Molecule|noun|A group of atoms joined together.|A water molecule has three atoms.
+Energy|noun|The power to do work or be active.|Exercise gives us energy.
+Electricity|noun|Power that travels through wires.|The storm cut off our electricity.
+Magnet|noun|A piece of metal that pulls iron towards it.|The magnet stuck to the fridge.
+Gravity|noun|The force that pulls things towards the ground.|Gravity keeps us on the Earth.
+Temperature|noun|How hot or cold something is.|The temperature fell below zero.
+Pressure|noun|The force of one thing pushing on another.|Check the air pressure in the tyres.
+Climate|noun|The usual weather in a place.|Spain has a warm climate.
+Pollution|noun|Harmful things in the air, water or land.|Air pollution is bad for our health.
+Environment|noun|The air, water and land around us.|Recycling helps the environment.
+Planet|noun|A large round object that moves around a star.|Mars is a red planet.
+Satellite|noun|An object sent into space to travel around the Earth.|The satellite sends weather pictures.
+Astronaut|noun|A person who travels into space.|The astronaut walked on the Moon.
+Rocket|noun|A vehicle used to travel into space.|The rocket took off at dawn.
+Galaxy|noun|A very large group of stars.|Our galaxy is called the Milky Way.
+Universe|noun|Everything that exists, including all of space.|The universe is still growing.
+Computer|noun|A machine that stores and works with information.|My computer is very slow today.
+Keyboard|noun|The set of buttons you use for typing.|I spilled tea on my keyboard.
+Software|noun|Programs used by a computer.|We installed new software.
+Internet|noun|The system that connects computers all over the world.|I found the recipe on the internet.
+Password|noun|A secret word that lets you use an account.|Never share your password.
+Machine|noun|A thing with moving parts that does a job.|The washing machine is broken.
+Engine|noun|The part of a car that makes it move.|The engine made a strange noise.
+Invention|noun|Something new that someone has made.|The telephone was a great invention.
+Technology|noun|The use of science to make useful things.|Technology changes quickly.
+Medicine|noun|Something you take to get better when you are ill.|Take this medicine twice a day.
+Hospital|noun|A place where ill people are cared for.|He spent a week in hospital.
+Disease|noun|An illness.|This disease is easy to treat.
+Vaccine|noun|Something that protects your body from an illness.|The nurse gave me a flu vaccine.
+Muscle|noun|A part of the body that helps you move.|He hurt a muscle in his leg.
+Skeleton|noun|All the bones in a body.|The human skeleton has 206 bones.
+Heart|noun|The part of the body that pumps blood.|My heart beats fast when I run.
+Brain|noun|The part of the body you think with.|The brain controls the body.
+Government|noun|The group of people who control a country.|The government built new schools.
+Election|noun|A time when people vote to choose a leader.|The election is next month.
+Citizen|noun|A person who belongs to a country.|She became a citizen last year.
+Justice|noun|Fair treatment under the law.|The family asked for justice.
+Economy|noun|The way a country makes and uses money.|Tourism helps the economy.
+Agriculture|noun|The work of farming.|Agriculture needs a lot of water.
+Population|noun|The number of people who live in a place.|The population of the town is growing.
+Culture|noun|The art, beliefs and customs of a group.|Food is part of our culture.
+Tradition|noun|Something a group has done for many years.|It is a family tradition to sing.
+Language|noun|The words people use to speak and write.|English is a global language.
+Conversation|noun|A talk between people.|We had a long conversation.
+Discovery|noun|Something found or learned for the first time.|It was an important discovery.
+Challenge|noun|Something new and difficult that tests you.|Learning to swim was a challenge.
+Opportunity|noun|A good chance to do something.|This job is a great opportunity.
+Solution|noun|The answer to a problem.|We found a simple solution.

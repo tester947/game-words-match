@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.WordHunt" parent="android:Theme.Material.NoActionBar" />
+</resources>

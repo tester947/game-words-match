@@ -1,0 +1,128 @@
+Abandon|verb|To leave something and not come back.|They had to abandon the sinking ship.
+Abundant|adjective|More than enough.|Fish are abundant in this lake.
+Accomplish|verb|To finish something successfully.|You can accomplish a lot in one day.
+Accurate|adjective|Correct in every detail.|The map is not accurate.
+Acquire|verb|To get something, often a skill.|It takes years to acquire this skill.
+Adapt|verb|To change to suit a new situation.|Animals adapt to cold weather.
+Adequate|adjective|Enough for what is needed.|We have an adequate supply of food.
+Adjacent|adjective|Next to something.|The car park is adjacent to the hotel.
+Advocate|verb|To support an idea in public.|Doctors advocate regular exercise.
+Ambiguous|adjective|Having more than one possible meaning.|His answer was ambiguous.
+Ambitious|adjective|Wanting very much to succeed.|She is an ambitious young lawyer.
+Anticipate|verb|To expect something and prepare for it.|We anticipate a busy summer.
+Apparent|adjective|Easy to see or understand.|It was apparent that he was lost.
+Appreciate|verb|To be thankful for something.|I appreciate your help.
+Authentic|adjective|Real, not a copy.|This is an authentic Roman coin.
+Beneficial|adjective|Having a good effect.|Fresh air is beneficial to everyone.
+Bewildered|adjective|Very confused.|The bewildered tourist asked for help.
+Brilliant|adjective|Extremely clever or bright.|It was a brilliant idea.
+Candid|adjective|Honest and direct.|Thank you for your candid opinion.
+Cautious|adjective|Careful to avoid danger.|Be cautious when you cross the ice.
+Coherent|adjective|Clear and easy to follow.|She gave a coherent explanation.
+Collaborate|verb|To work together with others.|The two schools collaborate on projects.
+Compassion|noun|A feeling of care for people who suffer.|The nurse showed great compassion.
+Compel|verb|To force someone to do something.|The law can compel you to pay.
+Compulsory|adjective|Required by a rule or law.|School is compulsory for children.
+Concise|adjective|Short and clear.|Keep your report concise.
+Consequence|noun|A result of an action.|Every choice has a consequence.
+Conserve|verb|To protect something from being wasted.|Turn off the tap to conserve water.
+Contradict|verb|To say the opposite of what someone said.|The two stories contradict each other.
+Contribute|verb|To give something to a shared effort.|Everyone can contribute an idea.
+Convince|verb|To make someone believe something.|You must convince the judge.
+Crucial|adjective|Extremely important.|Sleep is crucial for good health.
+Dedicated|adjective|Giving a lot of time and effort.|He is a dedicated teacher.
+Demonstrate|verb|To show how something works.|Let me demonstrate the new machine.
+Determined|adjective|Refusing to let anything stop you.|She was determined to win.
+Diligent|adjective|Working hard and carefully.|The diligent student checked every answer.
+Diminish|verb|To become smaller or weaker.|The pain will slowly diminish.
+Distinguish|verb|To see the difference between things.|Can you distinguish the twins?
+Diverse|adjective|Including many different types.|London is a diverse city.
+Dominate|verb|To have control or be the most important.|Tall buildings dominate the city centre.
+Durable|adjective|Lasting a long time without damage.|These boots are durable.
+Efficient|adjective|Working well without wasting time.|The new system is efficient.
+Elaborate|adjective|Having many careful details.|She wore an elaborate costume.
+Eliminate|verb|To remove something completely.|We want to eliminate mistakes.
+Eloquent|adjective|Speaking clearly and beautifully.|He gave an eloquent speech.
+Emerge|verb|To come out from somewhere.|The sun began to emerge from the clouds.
+Emphasise|verb|To show that something is important.|I must emphasise the need for care.
+Endeavour|verb|To try hard to do something.|We endeavour to answer every letter.
+Endure|verb|To suffer something difficult with patience.|They had to endure a long winter.
+Enhance|verb|To make something better.|Herbs enhance the taste of soup.
+Enthusiasm|noun|Great interest and excitement.|She talks about art with enthusiasm.
+Essential|adjective|Completely necessary.|Water is essential for life.
+Evaluate|verb|To judge how good something is.|Teachers evaluate our work.
+Exaggerate|verb|To say something is bigger or better than it is.|Do not exaggerate, it was a small fish.
+Exceptional|adjective|Unusually good.|Her memory is exceptional.
+Extravagant|adjective|Costing or spending too much money.|They held an extravagant party.
+Feasible|adjective|Possible to do.|Is your plan feasible?
+Flourish|verb|To grow or develop well.|Roses flourish in this garden.
+Formidable|adjective|Strong and a little frightening.|She is a formidable opponent.
+Frequent|adjective|Happening often.|He makes frequent trips to Paris.
+Frustrated|adjective|Annoyed because you cannot do what you want.|I was frustrated by the slow internet.
+Fundamental|adjective|Basic and very important.|Trust is fundamental to friendship.
+Genuine|adjective|Real and honest.|He has a genuine love of music.
+Gratitude|noun|The feeling of being thankful.|I want to show my gratitude.
+Hesitate|verb|To stop for a moment before acting.|Do not hesitate to call me.
+Identical|adjective|Exactly the same.|The two houses are identical.
+Illustrate|verb|To explain with pictures or examples.|This chart will illustrate my point.
+Immense|adjective|Extremely large.|The task needed immense effort.
+Impartial|adjective|Not supporting any side.|A judge must be impartial.
+Impulsive|adjective|Acting without thinking first.|Buying the boat was an impulsive decision.
+Inevitable|adjective|Certain to happen.|Change is inevitable.
+Influence|noun|The power to change how people think.|My aunt was a great influence on me.
+Ingenious|adjective|Very clever and original.|What an ingenious machine!
+Inquisitive|adjective|Eager to find things out.|Inquisitive children ask many questions.
+Inspire|verb|To make someone want to do something.|Great books inspire young writers.
+Integrity|noun|The quality of being honest and fair.|She is a leader of great integrity.
+Intricate|adjective|Having many small, detailed parts.|The carpet has an intricate pattern.
+Intuition|noun|Knowing something by feeling, without facts.|Trust your intuition.
+Invaluable|adjective|Extremely useful.|Your advice was invaluable.
+Magnificent|adjective|Extremely beautiful or impressive.|The palace is magnificent.
+Meticulous|adjective|Very careful about small details.|He is meticulous in his work.
+Mysterious|adjective|Strange and hard to explain.|We heard a mysterious noise.
+Negotiate|verb|To talk in order to reach an agreement.|The two sides will negotiate tomorrow.
+Nostalgia|noun|A warm feeling about the past.|Old songs fill me with nostalgia.
+Notorious|adjective|Famous for something bad.|The road is notorious for accidents.
+Obstacle|noun|Something that blocks your way.|Fear can be an obstacle to success.
+Obvious|adjective|Easy to see or understand.|The answer was obvious.
+Optimistic|adjective|Expecting good things to happen.|I am optimistic about the future.
+Pessimistic|adjective|Expecting bad things to happen.|He is pessimistic about the match.
+Outstanding|adjective|Extremely good.|The food was outstanding.
+Perceive|verb|To notice or understand something.|Dogs perceive sounds we cannot hear.
+Perseverance|noun|Continued effort even when it is difficult.|Her perseverance finally paid off.
+Persistent|adjective|Continuing without stopping.|A persistent cough kept him awake.
+Perspective|noun|A way of thinking about something.|Travel gives you a new perspective.
+Phenomenon|noun|Something that can be seen to happen.|A rainbow is a natural phenomenon.
+Plausible|adjective|Likely to be true.|His story sounds plausible.
+Precise|adjective|Exact.|Please give me the precise time.
+Prominent|adjective|Important, or easy to notice.|She is a prominent scientist.
+Prosperous|adjective|Rich and successful.|It was once a prosperous town.
+Reluctant|adjective|Not wanting to do something.|He was reluctant to leave.
+Remarkable|adjective|Unusual and worth noticing.|She has a remarkable voice.
+Resilient|adjective|Able to recover quickly from problems.|Children are often resilient.
+Resolve|verb|To find an answer to a problem.|We must resolve this argument.
+Restore|verb|To make something as good as it was before.|They plan to restore the old theatre.
+Reveal|verb|To show something that was hidden.|She will reveal the winner soon.
+Scarce|adjective|Hard to find because there is not enough.|Water is scarce in the desert.
+Significant|adjective|Large or important enough to matter.|There has been a significant change.
+Sincere|adjective|Meaning what you say.|Please accept my sincere thanks.
+Spontaneous|adjective|Done naturally, without planning.|We took a spontaneous trip to the sea.
+Strategy|noun|A plan for reaching a goal.|We need a new strategy to win.
+Subtle|adjective|Not easy to notice.|There is a subtle smell of mint.
+Superficial|adjective|Only on the surface; not deep.|The cut was superficial.
+Sustain|verb|To keep something going.|It is hard to sustain this speed.
+Tedious|adjective|Long, slow and boring.|Copying names is tedious work.
+Tolerant|adjective|Accepting people who are different.|We live in a tolerant society.
+Tranquil|adjective|Calm and quiet.|The lake was tranquil at sunset.
+Transform|verb|To change completely.|Paint can transform a room.
+Transparent|adjective|Clear enough to see through.|The bottle is transparent.
+Trivial|adjective|Not important.|They argued over a trivial matter.
+Unanimous|adjective|Agreed by everyone.|The vote was unanimous.
+Unique|adjective|Unlike anything else.|Every snowflake is unique.
+Versatile|adjective|Able to do many different things.|She is a versatile actor.
+Vibrant|adjective|Bright and full of life.|The market is full of vibrant colours.
+Vigilant|adjective|Watching carefully for danger.|Guards must stay vigilant at night.
+Vivid|adjective|Very clear and bright.|I had a vivid dream.
+Vulnerable|adjective|Easily hurt.|Young birds are vulnerable.
+Yearn|verb|To want something very much.|Many people yearn for peace.
+Zealous|adjective|Showing great energy for a cause.|He is a zealous supporter of the team.
