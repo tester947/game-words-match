@@ -11,6 +11,14 @@ The game builds and runs without any of this, using Google's test ads. You need 
 3. Copy the app ID (it contains `~`) and the three ad unit IDs (they contain `/`).
 4. Under **Privacy & messaging**, create the European regulations message. The app shows it when it is needed.
 
+**On Windows, one script does steps 2 and 3.** With the [GitHub CLI](https://cli.github.com) and Android Studio installed, run this from the repository folder:
+
+```
+powershell -ExecutionPolicy Bypass -File scripts\setup-github.ps1
+```
+
+It creates the signing key, stores the secrets, and asks for the AdMob IDs and privacy policy link. You can run it again later to fill in anything you skipped. Back up the `WordHunt-signing-key` folder it makes in your user folder.
+
 ## 2. Signing key
 
 Google Play needs every release signed with the same key. On your own computer, with Java installed:
@@ -38,7 +46,7 @@ Open **Settings > Secrets and variables > Actions** in this repository. AdMob ID
 | `KEY_ALIAS` | Secret | `wordhunt` |
 | `KEY_PASSWORD` | Secret | Key password, usually the same as the keystore password |
 
-With the [GitHub CLI](https://cli.github.com) installed, `scripts/setup-github.sh` asks for each value and stores it in the right place, including the key file. To do it by hand, turn the key file into text with `base64 -w0 wordhunt-release.jks` on Linux, `base64 -i wordhunt-release.jks` on a Mac, or `[Convert]::ToBase64String([IO.File]::ReadAllBytes("wordhunt-release.jks"))` in Windows PowerShell.
+On Mac or Linux with the [GitHub CLI](https://cli.github.com) installed, `scripts/setup-github.sh` asks for each value and stores it in the right place, including the key file. To do it by hand, turn the key file into text with `base64 -w0 wordhunt-release.jks` on Linux, `base64 -i wordhunt-release.jks` on a Mac, or `[Convert]::ToBase64String([IO.File]::ReadAllBytes("wordhunt-release.jks"))` in Windows PowerShell.
 
 `PLAY_SERVICE_ACCOUNT_JSON` from the blueprint is not used, because this version is uploaded to Google Play by hand.
 
