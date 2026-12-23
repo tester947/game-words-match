@@ -17,7 +17,7 @@ The game builds and runs without any of this, using Google's test ads. You need 
 powershell -ExecutionPolicy Bypass -File scripts\setup-github.ps1
 ```
 
-It creates the signing key, stores the secrets, and asks for the AdMob IDs and privacy policy link. You can run it again later to fill in anything you skipped. Back up the `WordHunt-signing-key` folder it makes in your user folder.
+It creates the signing key, stores the secrets, and asks for the AdMob IDs and privacy policy link. You can run it again later to fill in anything you skipped. The key and its password are kept in `Documents\WordHuntSigning`. If that folder already has a key, the script uses it. Back the folder up somewhere private.
 
 ## 2. Signing key
 

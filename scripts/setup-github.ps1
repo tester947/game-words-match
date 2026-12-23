@@ -3,7 +3,7 @@
 # Run: powershell -ExecutionPolicy Bypass -File setup-github.ps1
 $ErrorActionPreference = 'Stop'
 $repo = 'tester947/game-words-match'
-$backup = Join-Path $HOME 'WordHunt-signing-key'
+$backup = Join-Path ([Environment]::GetFolderPath('MyDocuments')) 'WordHuntSigning'
 # Windows PowerShell can otherwise put invisible characters in front of text it passes to gh.
 $OutputEncoding = New-Object System.Text.ASCIIEncoding
 
@@ -26,8 +26,8 @@ function Set-Secret($name, $value) {
 }
 
 # 1. Signing key. An existing key is never replaced, because Google Play needs the same one for every update.
-$store = Join-Path $backup 'wordhunt-release.jks'
-$passwordFile = Join-Path $backup 'password.txt'
+$store = Join-Path $backup 'upload-keystore.jks'
+$passwordFile = Join-Path $backup 'github-secrets.txt'
 $names = 'ANDROID_KEYSTORE_BASE64', 'KEYSTORE_PASSWORD', 'KEY_ALIAS', 'KEY_PASSWORD'
 $missing = @($names | Where-Object { $secrets -notcontains $_ })
 if ($missing.Count -eq 0) {
@@ -50,16 +50,26 @@ if ($missing.Count -eq 0) {
         $random.GetBytes($bytes)
         $env:WORDHUNT_KEY_PASSWORD = [BitConverter]::ToString($bytes).Replace('-', '').ToLower()
         # Saved before the key exists, so a key can never be left without its password.
-        Set-Content -Path $passwordFile -Value $env:WORDHUNT_KEY_PASSWORD -Encoding ASCII
+        Set-Content -Path $passwordFile -Encoding ASCII -Value @(
+            'Word Hunt signing secrets. Private: do not share or upload this file.'
+            'ANDROID_KEYSTORE_BASE64=(copy everything in ANDROID_KEYSTORE_BASE64.txt)'
+            "KEYSTORE_PASSWORD=$env:WORDHUNT_KEY_PASSWORD"
+            'KEY_ALIAS=wordhunt'
+            "KEY_PASSWORD=$env:WORDHUNT_KEY_PASSWORD"
+        )
         & $keytool -genkeypair -keystore $store -storetype PKCS12 -alias wordhunt -keyalg RSA -keysize 4096 -validity 10000 `
             -dname 'CN=Word Hunt' -storepass:env WORDHUNT_KEY_PASSWORD -keypass:env WORDHUNT_KEY_PASSWORD
         $made = $LASTEXITCODE
         Remove-Item Env:WORDHUNT_KEY_PASSWORD
         if ($made -ne 0) { Stop-Setup 'The signing key could not be created.' }
     }
-    if (-not (Test-Path $passwordFile)) { Stop-Setup "Found $store but not its password.txt. Put that file back and run this again." }
-    $password = (Get-Content $passwordFile -Raw).Trim()
-    Set-Secret 'ANDROID_KEYSTORE_BASE64' ([Convert]::ToBase64String([IO.File]::ReadAllBytes($store)))
+    if (-not (Test-Path $passwordFile)) { Stop-Setup "Found $store but not its github-secrets.txt. Put that file back and run this again." }
+    $line = Get-Content $passwordFile | Where-Object { $_ -match '^KEYSTORE_PASSWORD=.' } | Select-Object -First 1
+    if (-not $line) { Stop-Setup "There is no KEYSTORE_PASSWORD line in $passwordFile." }
+    $password = $line.Substring('KEYSTORE_PASSWORD='.Length).Trim()
+    $base64 = [Convert]::ToBase64String([IO.File]::ReadAllBytes($store))
+    Set-Content -Path (Join-Path $backup 'ANDROID_KEYSTORE_BASE64.txt') -Value $base64 -Encoding ASCII
+    Set-Secret 'ANDROID_KEYSTORE_BASE64' $base64
     Set-Secret 'KEYSTORE_PASSWORD' $password
     Set-Secret 'KEY_ALIAS' 'wordhunt'
     Set-Secret 'KEY_PASSWORD' $password
